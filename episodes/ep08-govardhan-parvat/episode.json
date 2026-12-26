@@ -1,0 +1,36 @@
+{
+  "id": "ep08",
+  "slug": "govardhan-parvat",
+  "title": "श्रीकृष्ण और गोवर्धन पर्वत",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 8,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 24, "kind": "sweet", "offset": 0 },
+      { "word": 48, "kind": "hit", "offset": 0 },
+      { "word": 77, "kind": "drop", "offset": 0 },
+      { "word": 112, "kind": "arrive", "offset": 0 },
+      { "word": 138, "kind": "sweet", "offset": 0 },
+      { "word": 154, "kind": "smile", "offset": 0 },
+      { "word": 167, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 117,
+    "offset": 0.25,
+    "badge": "EP 08",
+    "badgeY": 330,
+    "line1": "Govardhan",
+    "hot": "PARVAT",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}

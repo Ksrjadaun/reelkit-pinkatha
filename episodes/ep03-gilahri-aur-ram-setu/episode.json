@@ -1,0 +1,36 @@
+{
+  "id": "ep03",
+  "slug": "gilahri-aur-ram-setu",
+  "title": "गिलहरी और राम सेतु",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 3,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 14, "kind": "hit", "offset": 0 },
+      { "word": 21, "kind": "sweet", "offset": 0 },
+      { "word": 38, "kind": "drop", "offset": 0 },
+      { "word": 54, "kind": "chime", "offset": 0 },
+      { "word": 66, "kind": "arrive", "offset": 0 },
+      { "word": 72, "kind": "smile", "offset": 0 },
+      { "word": 81, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 69,
+    "offset": 0.6,
+    "badge": "EP 03",
+    "badgeY": 330,
+    "line1": "Gilahri Ki",
+    "hot": "SEVA",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}

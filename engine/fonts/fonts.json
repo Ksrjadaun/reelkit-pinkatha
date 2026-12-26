@@ -1,0 +1,9 @@
+{
+    "Poppins-ExtraBold.ttf": {
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-ExtraBold.ttf",
+        "sha256": "f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1",
+        "licence": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+        "licence_file": "OFL-Poppins.txt",
+        "family": "Poppins 800 (captions, cover)"
+    }
+}

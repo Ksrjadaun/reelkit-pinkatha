@@ -1,0 +1,11 @@
+{
+  "id": "epNN",
+  "slug": "slug",
+  "title": "Title",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": { "seed": 3, "level": 0.2, "cues": [] },
+  "cover": { "word": 0, "offset": 0.3, "badge": "EP NN", "badgeY": 330, "line1": "", "hot": "", "line2": "", "sub": "" },
+  "captions": { "mode": "plain", "y": 1265 }
+}

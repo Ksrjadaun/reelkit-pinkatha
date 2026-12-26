@@ -1,0 +1,36 @@
+{
+  "id": "ep07",
+  "slug": "ganesh-ki-parikrama",
+  "title": "गणेश जी की माता-पिता परिक्रमा",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 7,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 45, "kind": "arrive", "offset": 0 },
+      { "word": 71, "kind": "chime", "offset": 0 },
+      { "word": 96, "kind": "sweet", "offset": 0 },
+      { "word": 122, "kind": "smile", "offset": 0 },
+      { "word": 127, "kind": "hit", "offset": 0 },
+      { "word": 154, "kind": "arrive", "offset": 0 },
+      { "word": 168, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 164,
+    "offset": 0.3,
+    "badge": "EP 07",
+    "badgeY": 330,
+    "line1": "Ganesh Ki",
+    "hot": "BHAKTI",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}

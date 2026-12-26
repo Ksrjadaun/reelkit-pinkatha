@@ -1,0 +1,16 @@
+{
+  "name": "reelkit-remotion",
+  "private": true,
+  "description": "Optional: render / preview the same canvas engine through Remotion (Studio scrubbing, Remotion Lambda, mixing with other Remotion comps).",
+  "scripts": {
+    "studio": "remotion studio src/index.ts --public-dir ..",
+    "render": "remotion render src/index.ts Reel --public-dir .."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": { "@types/react": "19.1.2", "typescript": "5.8.3" }
+}

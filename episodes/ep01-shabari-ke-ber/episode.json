@@ -1,0 +1,22 @@
+{
+  "id": "ep01",
+  "example": true,
+  "slug": "shabari-ke-ber",
+  "title": "Shabari ke Ber",
+  "lang": "hi",
+  "voice": { "provider": "sarvam", "voice": "nachiket_hi_devotional", "model": "bulbul:v4-flash", "pace": 1.0 },
+  "duration": 29.6,
+  "music": {
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 29, "kind": "drop" },
+      { "word": 32, "kind": "sweet" },
+      { "word": 38, "kind": "arrive" },
+      { "word": 54, "kind": "hit" },
+      { "word": 59, "kind": "smile" },
+      { "word": 64, "kind": "moral", "offset": -0.0 }
+    ]
+  },
+  "cover": { "t": 18.6, "badge": "EP 01", "line1": "Shabari ke", "hot": "JHOOTHE BER", "line2": "", "sub": "Ramayan ki Kahaniyaan" },
+  "captions": { "mode": "plain", "y": 1265 }
+}

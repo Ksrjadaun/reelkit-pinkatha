@@ -1,0 +1,13 @@
+.env
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+episodes/*/build/
+episodes/*/out/frames/
+episodes/*/out/*.mp4
+remotion/node_modules/
+dist/
+engine/fonts/*.ttf
+engine/fonts/*.otf
+engine/fonts/OFL-*.txt

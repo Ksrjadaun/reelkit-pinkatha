@@ -1,0 +1,46 @@
+{
+  "name": "Pinkatha",
+  "scenes_per_30s": [
+    10,
+    16
+  ],
+  "scene_seconds": [
+    0.8,
+    4.5
+  ],
+  "scene_rule": "Pinkatha uses 10–16 shots per 30 s (about one per sentence, 1.2–3.5 s each)",
+  "hard_cuts": "normal",
+  "cut_hint": "Pinkatha cuts hard (automatic punch-in); xf: .3–.5 only for time passing and into the dusk finale",
+  "must_call": {
+    "frame(": "shots.js never calls frame() — every shot draws its world and characters inside frame(x, t, set, ground, c, o, x => {…})",
+    "put(": "shots.js never calls put() — characters are drawn with put(x, who, X, Y, s, pose, t)"
+  },
+  "should_call": {
+    "camAt(": "every shot moves the camera: const c = camAt(lt, d, [x, y, z], [x, y, z])"
+  },
+  "figure_layer": {
+    "figures": [
+      "put"
+    ],
+    "head_r": 80,
+    "caption_size": 104,
+    "caption_y": 1265,
+    "typical_frac": 0.109
+  },
+  "figure_word": "character",
+  "scene_word": "shot",
+  "warn_top_crop": true,
+  "top_crop_fix": "zoom out or use a smaller camera centre y (Ram with his tall mukut: close-up zoom ≤ 3)",
+  "caption_fix": "the caption (y 1265) may cross a body but never a face: frame every head above screen y 1150 (close-up: camera centre y = feet − 300)",
+  "moral_cue": "moral",
+  "slow_hint": "lower dof (background blur costs most) or draw fewer effects",
+  "flip_param": true,
+  "captions_script": "roman",
+  "chunk_words": [
+    1,
+    3,
+    3
+  ],
+  "max_cues": 9,
+  "flip_hint": "pose option flip: 1"
+}

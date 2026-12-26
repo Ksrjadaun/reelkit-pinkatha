@@ -1,0 +1,36 @@
+{
+  "id": "ep06",
+  "slug": "hanuman-aur-sanjeevani",
+  "title": "हनुमानजी और संजीवनी पर्वत",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 6,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "hit", "offset": 0.1 },
+      { "word": 60, "kind": "arrive", "offset": 0 },
+      { "word": 101, "kind": "drop", "offset": 0 },
+      { "word": 107, "kind": "chime", "offset": 0 },
+      { "word": 126, "kind": "arrive", "offset": 0 },
+      { "word": 134, "kind": "sweet", "offset": 0 },
+      { "word": 162, "kind": "smile", "offset": 0 },
+      { "word": 173, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 146,
+    "offset": 0.3,
+    "badge": "EP 06",
+    "badgeY": 330,
+    "line1": "Hanuman Ki",
+    "hot": "BHAKTI",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}

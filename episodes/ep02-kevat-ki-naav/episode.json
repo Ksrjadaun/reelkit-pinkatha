@@ -1,0 +1,36 @@
+{
+  "id": "ep02",
+  "slug": "kevat-ki-naav",
+  "title": "केवट की नाव",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 3,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 21, "kind": "drop", "offset": 0 },
+      { "word": 25, "kind": "hit", "offset": 0 },
+      { "word": 38, "kind": "chime", "offset": 0 },
+      { "word": 51, "kind": "arrive", "offset": 0 },
+      { "word": 62, "kind": "smile", "offset": 0 },
+      { "word": 72, "kind": "sweet", "offset": 0 },
+      { "word": 78, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 52,
+    "offset": 1.0,
+    "badge": "EP 02",
+    "badgeY": 330,
+    "line1": "Kevat Ki",
+    "hot": "BHAKTI",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}

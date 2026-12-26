@@ -1,0 +1,37 @@
+{
+  "handle": "",
+  "brand_hashtag": "",
+  "series": "",
+  "series_line": "har kahani, ek seekh",
+  "language": "hi",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "voice": {
+    "provider": "sarvam",
+    "voice": "nachiket_hi_devotional",
+    "model": "bulbul:v4-flash",
+    "pace": 1.0,
+    "temperature": 0.6
+  },
+  "voice_alternatives": {
+    "elevenlabs": {
+      "provider": "elevenlabs",
+      "voice": "<voice_id from your ElevenLabs Voice Library>",
+      "model": "eleven_multilingual_v2",
+      "stability": 0.5,
+      "similarity": 0.8,
+      "style": 0.3
+    },
+    "openai": {
+      "provider": "openai",
+      "voice": "ash",
+      "model": "gpt-4o-mini-tts",
+      "instructions": "Warm, calm Indian storyteller narrating a devotional Ramayan tale in Hindi. Slow, gentle, reverent. Natural pauses at commas."
+    }
+  },
+  "loudness_lufs": -14,
+  "example_series": "Ramayan ki Kahaniyaan"
+}

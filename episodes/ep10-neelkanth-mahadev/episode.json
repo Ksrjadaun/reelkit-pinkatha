@@ -1,0 +1,36 @@
+{
+  "id": "ep10",
+  "slug": "neelkanth-mahadev",
+  "title": "समुद्र मंथन और नीलकंठ महादेव",
+  "lang": "hi",
+  "voice": {},
+  "tail": 0.75,
+  "music": {
+    "seed": 10,
+    "level": 0.2,
+    "cues": [
+      { "word": 0, "kind": "chime", "offset": 0.05 },
+      { "word": 58, "kind": "hit", "offset": 0 },
+      { "word": 83, "kind": "drop", "offset": 0 },
+      { "word": 117, "kind": "arrive", "offset": 0 },
+      { "word": 133, "kind": "arrive", "offset": 0 },
+      { "word": 146, "kind": "hit", "offset": 0 },
+      { "word": 168, "kind": "sweet", "offset": 0 },
+      { "word": 189, "kind": "moral", "offset": 0 }
+    ]
+  },
+  "cover": {
+    "word": 168,
+    "offset": 0.4,
+    "badge": "",
+    "badgeY": 330,
+    "line1": "Neelkanth",
+    "hot": "MAHADEV",
+    "line2": "",
+    "sub": ""
+  },
+  "captions": {
+    "mode": "plain",
+    "y": 1265
+  }
+}
